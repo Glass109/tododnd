@@ -1,0 +1,11 @@
+[package]
+name = "tododnd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.57", features = ["derive"] }
+home = "0.5.12"
+inquire = "0.9.3"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_yaml = "0.9.34"
